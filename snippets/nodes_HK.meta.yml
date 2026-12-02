@@ -1,4 +1,20 @@
 proxies:
+- name: 🇭🇰234893 | ⚡️Telegram = t.me/S...
+  password: alvin9999.com
+  port: 34567
+  server: 42.200.231.107
+  skip-cert-verify: false
+  sni: quick.634570.xyz
+  tls: false
+  type: hysteria2
+- name: 🇭🇰234951 | ⚡️Telegram = t.me/S...
+  password: alvin9999.com
+  port: 34567
+  server: quick.634570.xyz
+  skip-cert-verify: false
+  sni: quick.634570.xyz
+  tls: false
+  type: hysteria2
 - name: Tel-@ProxyMtAlpha🐻 8
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9

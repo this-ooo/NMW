@@ -7,13 +7,6 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #4'
-  password: 8ea3b839-a364-4402-992d-aa6b5d3d2166
-  port: 4444
-  server: 48.102.214.173
-  sni: fl1.edgeport.cloud
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 🇺🇸 美国1|@ripaojiedian
   network: ws
