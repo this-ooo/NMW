@@ -1,1 +1,7 @@
-proxies: []
+proxies:
+- name: Secure@66.154.102.29:8444?sni=...
+  password: Hy2
+  port: 443
+  server: 66.154.102.29
+  tls: false
+  type: hysteria2
