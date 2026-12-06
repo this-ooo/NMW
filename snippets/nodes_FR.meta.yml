@@ -1,4 +1,14 @@
 proxies:
+- name: AhmadV2ray 🇫🇷
+  obfs: salamander
+  obfs-password: dh3z8n838utg9hi7
+  password: k2y7esks2d8om6bf
+  port: 443
+  server: 130.49.179.132
+  skip-cert-verify: false
+  sni: 130.49.179.132
+  tls: false
+  type: hysteria2
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
