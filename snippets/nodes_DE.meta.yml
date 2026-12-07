@@ -1,4 +1,11 @@
 proxies:
+- name: 🕹️7@oneclickvpnkeys
+  password: fdffdc6d-5e23-4e7f-9158-45f7a691a1ca
+  port: 443
+  server: 78.17.215.224
+  sni: ecg.medic-ml.ru
+  tls: false
+  type: hysteria2
 - name: 🇩🇪 德国|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
