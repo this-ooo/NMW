@@ -1,15 +1,1 @@
-proxies:
-- name: 📤11@oneclickvpnkeys
-  password: 956be5ef-acf8-4597-8277-f503293df5be
-  port: 54183
-  server: 189.74.114.170
-  sni: api.willowferry.top
-  tls: false
-  type: hysteria2
-- name: 📤2@oneclickvpnkeys
-  password: ce72a1ed-d74d-4e2c-9114-9633760a18a8
-  port: 54183
-  server: 189.74.114.201
-  sni: api.willowferry.top
-  tls: false
-  type: hysteria2
+proxies: []

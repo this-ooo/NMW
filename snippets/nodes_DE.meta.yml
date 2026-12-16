@@ -5,6 +5,7 @@ proxies:
   password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
   port: 443
   server: hhhhh.apruxdomain.lol
+  skip-cert-verify: true
   sni: hhhhh.apruxdomain.lol
   tls: false
   type: hysteria2
