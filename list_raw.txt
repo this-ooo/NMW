@@ -14,8 +14,7 @@ hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0&
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231#%40OutlineReleasedKey%20%231
 hysteria2://1798449136@84.38.185.57:443?insecure=1&sni=us3.lumacache.com&obfs=salamander&obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d#%40meliproxyy
 hysteria2://2c366360-0333-4738-9423-6d5b378e3594@108.181.9.242:443?insecure=1&sni=iosapps.itunes.apple.com#%F0%9F%9A%B997%40v2ray_configs_pools
-hysteria2://4afd4e1b1b0edd429b10d800a1cf64a7@47.89.232.46:8443?sni=hysteria2.local,us#%F0%9F%87%BA%F0%9F%87%B8249344%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me/S...
-hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com#%F0%9F%87%B3%F0%9F%87%B1249345%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me/S...
+hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com#%40OutlineReleasedKey%20%232
 hysteria2://54d2f622-fd71-4f5f-8813-832b68f4ca3b@104.165.205.42:8443?sni=speedtestmark.com#%F0%9F%87%B1%F0%9F%87%BB249346%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me/S...
 hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?insecure=0&alpn=h3&sni=dl.shayanshopsoftnew.ir&obfs=salamander&obfs-password=eqzkfwjlso4xl4dn#%20%E2%9A%9C%EF%B8%8FJoin%20-%3E%5BTelegram%3Atik7net_vp...
 hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?insecure=0&sni=fiproxy1.lockdwn.com&obfs=salamander&obfs-password=uw9b2qq5rx#Telegram%3A%40v2rayng3
@@ -91,7 +90,7 @@ https://mrwdfNTD8M79LCukCieldrqZWqs=:exaxgqkKkd0TAMrCxeonWg==@usgp1-cdn-route.co
 https://:None@193.176.84.24:9002
 vless://ead3595f-4020-4e76-a3ec-c248e1a2f2f7@free.fugui.lol:47396?allowInsecure=0&sni=swdist.apple.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#TW_speednode_0026
 https://172.64.69.89:443
-anytls://2902c46c8493@er8u54dh.df6h451rh.xin:443/?insecure=1&sni=px.ads.linkedin.com#%E5%8F%B0%E6%B9%BE3%7C%40ripaojiedian
 anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443/?insecure=1&sni=docs.microsoft.com&fp=chrome#%E9%A6%99%E6%B8%AF3%7C%40ripaojiedian
-anytls://0324fbc29561@a54ge.df6h451rh.xin:443/?insecure=1&sni=docs.microsoft.com&fp=chrome#%E5%8F%B0%E6%B9%BE2%7C%40ripaojiedian
 anytls://0324fbc29561@mfjh645drfj1dr6j5.df6h451rh.xin:443/?insecure=1&sni=px.ads.linkedin.com&fp=chrome#%E5%8F%B0%E6%B9%BE%7C%40ripaojiedian
+anytls://2902c46c8493@er8u54dh.df6h451rh.xin:443/?insecure=1&sni=px.ads.linkedin.com#%E5%8F%B0%E6%B9%BE3%7C%40ripaojiedian
+anytls://0324fbc29561@a54ge.df6h451rh.xin:443/?insecure=1&sni=docs.microsoft.com&fp=chrome#%E5%8F%B0%E6%B9%BE2%7C%40ripaojiedian

@@ -7,13 +7,6 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: 🇺🇸249344 | ⚡️Telegram = t.me/S...
-  password: 4afd4e1b1b0edd429b10d800a1cf64a7
-  port: 8443
-  server: 47.89.232.46
-  sni: hysteria2.local,us
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 🇺🇸 美国1|@ripaojiedian
   network: ws

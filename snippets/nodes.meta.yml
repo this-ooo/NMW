@@ -136,14 +136,7 @@ proxies:
   sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
-- name: 🇺🇸249344 | ⚡️Telegram = t.me/S...
-  password: 4afd4e1b1b0edd429b10d800a1cf64a7
-  port: 8443
-  server: 47.89.232.46
-  sni: hysteria2.local,us
-  tls: false
-  type: hysteria2
-- name: 🇳🇱249345 | ⚡️Telegram = t.me/S...
+- name: '@OutlineReleasedKey #2'
   password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
   port: 37447
   server: 31.56.184.37
