@@ -18,6 +18,7 @@ hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolf
 hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?insecure=0&alpn=h3&sni=dl.shayanshopsoftnew.ir&obfs=salamander&obfs-password=eqzkfwjlso4xl4dn#%20%E2%9A%9C%EF%B8%8FJoin%20-%3E%5BTelegram%3Atik7net_vp...
 hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?insecure=0&sni=fiproxy1.lockdwn.com&obfs=salamander&obfs-password=uw9b2qq5rx#Telegram%3A%40v2rayng3
 hysteria2://71rv8razg7dylovi@128.140.7.223:30000?insecure=0&sni=dash.mahdighofran.xyz&obfs=salamander&obfs-password=ovhugc2itg9w5jyx#%40EXPRESSVPN_420
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@54.251.208.165:443?insecure=1&sni=www.bing.com#%F0%9F%87%B8%F0%9F%87%ACSG-%F0%9F%9A%80%40VPNine1
 hysteria2://AJ02ZEa6nTedX4HpVsdk@176.122.142.220:8444?insecure=1&sni=www.lovelive-anime.jp#%F0%9F%9A%B9100%40v2ray_configs_pools
 hysteria2://KevinZakarian@179.61.132.96:8443?insecure=1&sni=179.61.132.96&obfs=salamander&obfs-password=KevinZakarian#%F0%9F%A9%B5%2B%40Azarakhsh_Proxy%2B%F0%9F%A9%B7
 hysteria2://Telegram@179.61.138.145:443?insecure=0&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
