@@ -1,4 +1,13 @@
 proxies:
+- name: 🇩🇪251948 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: 141bykif4148rtll
+  password: 5wnfo81jw35128k0
+  port: 48295
+  server: 31.76.27.151
+  sni: 31.76.27.151
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 德国|@ripaojiedian
