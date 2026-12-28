@@ -1,26 +1,27 @@
 proxies:
-- name: 🇩🇪251948 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: 141bykif4148rtll
-  password: 5wnfo81jw35128k0
-  port: 48295
-  server: 31.76.27.151
-  sni: 31.76.27.151
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 德国|@ripaojiedian
+  name: 德国2|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
-    public-key: u2PdzKen_5-t9FgXTEMyNTWEEjbVYDeBsWCTJxrZjhs
-    short-id: '!!str 4258ff6011769b10'
-  server: 46.28.69.209
+    public-key: 5i36yRZcBsvvqZgslhSdChRsbW-SVxwA4UEC-_5eKDc
+    short-id: '!!str ed01ae834922b965'
+  server: 47.254.173.61
   servername: www.ubuntu.com
+  skip-cert-verify: true
+  tfo: false
   tls: false
   type: vless
-  uuid: f129b529-b45c-4c42-887f-9c311e157b5d
+  udp: true
+  uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国|@ripaojiedian
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.145
+  type: ss
+  udp: true
 - name: DE_speednode_0003
   port: 443
   server: 159.69.94.125
