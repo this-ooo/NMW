@@ -1,12 +1,4 @@
 proxies:
-- name: 🎅35@oneclickvpnkeys
-  password: dongtaiwang.com
-  port: 22000
-  server: 62.210.124.146
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: false
-  type: hysteria2
 - name: '@WallWeb Enzonic 🇫🇷 France Rou...'
   obfs: salamander
   obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG

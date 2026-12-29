@@ -89,14 +89,6 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- name: 🇰🇷253614 | ⚡️Telegram = t.me/S...
-  password: f6207505171a5f7e7cb36ae9
-  port: 443
-  server: 158.180.78.108
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
@@ -239,6 +231,29 @@ proxies:
   sni: nl.nobelchat.ru
   tls: false
   type: hysteria2
+- name: 🇳🇱253837 | ⚡️Telegram = t.me/S...
+  password: OD6gGbGU9a
+  port: 443
+  server: 195.133.24.124
+  sni: hys26.wba-pn.ru
+  tls: false
+  type: hysteria2
+- name: 🇬🇧253838 | ⚡️Telegram = t.me/S...
+  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
+  port: 8443
+  server: 205.237.109.162
+  skip-cert-verify: true
+  sni: hopp-netherland-new.dynuddns.net
+  tls: false
+  type: hysteria2
+- name: 🇬🇧253839 | ⚡️Telegram = t.me/S...
+  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
+  port: 8443
+  server: 205.237.109.163
+  skip-cert-verify: true
+  sni: hopp-netherland-new.dynuddns.net
+  tls: false
+  type: hysteria2
 - name: '@prrofile_purple | ViP ⚡'
   obfs: salamander
   obfs-password: Telegram@vpnjey
@@ -247,6 +262,15 @@ proxies:
   server: 179.61.138.145
   skip-cert-verify: false
   sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 🇪🇪253746 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: 8be36a5c88bb383fc519239c2bb92bba
+  password: ae35dcfe-cc95-4f17-bcf6-e402a36fc3af
+  port: 8443
+  server: 79.98.37.253
+  sni: vpn-rating.space
   tls: false
   type: hysteria2
 - name: '@KAFING_2'
