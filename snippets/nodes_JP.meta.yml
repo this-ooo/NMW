@@ -1,4 +1,13 @@
 proxies:
+- name: 🇯🇵254686 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: bstvav34c52yyiry
+  password: vn6ur865fuguzrhm
+  port: 10646
+  server: 156.231.116.252
+  sni: 156.231.116.252
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   name: 🇯🇵 日本4|@ripaojiedian
   network: ws

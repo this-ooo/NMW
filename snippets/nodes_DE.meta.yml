@@ -1,4 +1,14 @@
 proxies:
+- name: 'Telegram@vpnjey #16'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpnjeY
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
 - cipher: chacha20-ietf-poly1305
   name: 🇩🇪 德国|@ripaojiedian
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
