@@ -1,14 +1,4 @@
 proxies:
-- name: 🇩🇪254894 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: DuyU1j1JaA426Xyo3yowNl1BWmghYQC2
-  password: 582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe
-  port: 31443
-  server: 172.104.203.43
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  tls: false
-  type: hysteria2
 - cipher: chacha20-ietf-poly1305
   name: 🇩🇪 德国|@ripaojiedian
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
@@ -16,47 +6,16 @@ proxies:
   server: a-3f5364904830.cuivert.ir
   type: ss
   udp: true
-- name: DE_speednode_0003
-  port: 443
-  server: 159.69.94.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DE_speednode_0004
-  port: 443
-  server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DE_speednode_0005
+- name: DE_speednode_0001
   port: 443
   server: 213.109.163.119
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: DE_speednode_0006
-  password: None
+- name: DE_speednode_0002
   port: 443
   server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DE_speednode_0007
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 167.172.172.190
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: testuser1
-- name: DE_speednode_0008
-  port: 443
-  server: 176.94.74.21
   skip-cert-verify: true
   tls: true
   type: http
