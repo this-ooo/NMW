@@ -1,12 +1,12 @@
 proxies:
-- name: 'Telegram@vpnjey #16'
+- name: 🇩🇪254894 | ⚡️Telegram = t.me/S...
   obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: vpnjeY
-  port: 36264
-  server: 179.61.138.145
+  obfs-password: DuyU1j1JaA426Xyo3yowNl1BWmghYQC2
+  password: 582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe
+  port: 31443
+  server: 172.104.203.43
   skip-cert-verify: true
-  sni: de2.jey.cc.cd
+  sni: api.push.apple.com
   tls: false
   type: hysteria2
 - cipher: chacha20-ietf-poly1305
