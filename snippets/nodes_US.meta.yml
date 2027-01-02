@@ -1,10 +1,28 @@
 proxies:
+- name: 🇺🇸2@exclavevpn
+  obfs: salamander
+  obfs-password: f8ceea3b22c936043d4e
+  password: 9180a5d0c6d210deafd3
+  port: 8444
+  server: 198.44.19.125
+  skip-cert-verify: true
+  sni: 198-44-19-125.sslip.io
+  tls: false
+  type: hysteria2
 - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
   skip-cert-verify: true
   sni: vk.com
+  tls: false
+  type: hysteria2
+- name: 🇺🇸US-🚀@VPNine1
+  password: e3690fe734c0c35f9a54c7c4
+  port: 443
+  server: 35.212.223.123
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
